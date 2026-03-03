@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+/Users/marioquercia/eclipse-workspace/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
+3259872558.index
+1178664938.index
+4219284867.index
+2749099438.index
+2714597635.index

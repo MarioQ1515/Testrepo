@@ -1,0 +1,14 @@
+# Eclipse / workspace
+.metadata/
+**/bin/
+**/target/
+
+# Eclipse project settings (opcional ignorar)
+**/.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
